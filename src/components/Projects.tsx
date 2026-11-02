@@ -216,7 +216,7 @@ const ProjectFolder: FC<ProjectFolderProps> = ({
 };
 
 export const Projects: FC = () => {
-    const sortedCategories = ['e_commerce', 'web', 'python', '.NET', 'other'];
+    const sortedCategories = ['e_commerce', 'python', 'web', '.NET', 'other'];
     const [openCategories, setOpenCategories] = useState<Set<string>>(new Set());
     const [openProjects, setOpenProjects] = useState<Set<string>>(new Set());
     const [lastOpenedProject, setLastOpenedProject] = useState<string | null>(null);
